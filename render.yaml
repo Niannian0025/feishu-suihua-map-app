@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: feishu-suihua-map-app
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: FEISHU_APP_ID
+        sync: false
+      - key: FEISHU_APP_SECRET
+        sync: false
+      - key: FEISHU_BASE_TOKEN
+        value: LTNAbCQJ7a1zVVs3hcAcvjM6n2w
+      - key: FEISHU_REGION_TABLE_ID
+        value: tblEWw8cXvTgQc3w

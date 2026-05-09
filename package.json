@@ -1,0 +1,13 @@
+{
+  "name": "feishu-suihua-map-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "绥化大北农50公里区域作战地图飞书网页应用",
+  "scripts": {
+    "start": "node server.js",
+    "preview": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
